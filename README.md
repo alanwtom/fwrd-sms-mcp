@@ -1,5 +1,7 @@
 # fwrd-sms-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alanwtom-fwrd-sms-mcp-a54cec0a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alanwtom-fwrd-sms-mcp-a54cec0a)
+
 An MCP server that hands your AI agent the SMS verification codes sent to your iPhone. It needs
 the [Fwrd](https://www.fwrdsms.com) iPhone app, which forwards each text to the server, and you
 deploy it to your own Cloudflare account.
